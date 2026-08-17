@@ -1,0 +1,17 @@
+{
+  "name": "com.vrquicktest.editor",
+  "version": "1.0.0",
+  "displayName": "VR QuickTest",
+  "description": "Builds only the active Unity scene for Android, deploys it through ADB, launches it on a standalone VR headset, and streams device logs.",
+  "unity": "2021.3",
+  "keywords": [
+    "vr",
+    "quest",
+    "android",
+    "adb",
+    "editor"
+  ],
+  "author": {
+    "name": "VR QuickTest Contributors"
+  }
+}

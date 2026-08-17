@@ -1,0 +1,20 @@
+{
+  "name": "VRQuickTest.Editor.Tests",
+  "rootNamespace": "VRQuickTest.Tests",
+  "references": [
+    "VRQuickTest.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "noEngineReferences": false
+}
