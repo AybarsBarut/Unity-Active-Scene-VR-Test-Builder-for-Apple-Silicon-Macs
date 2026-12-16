@@ -9,6 +9,15 @@ stream the application's device log into Unity.
 > and minimizes that build by temporarily building only the active scene and
 > automatically deploying it to the headset.
 
+**Türkçe Özet:** VR QuickTest, Apple Silicon Mac (ve Windows) üzerindeki Unity geliştiricilerinin aktif VR sahnesini tek tıkla Android APK olarak derleyip ADB üzerinden Meta Quest veya Android XR başlığına yüklemesini ve canlı log akışını izlemesini sağlayan Unity Editor paketidir.
+
+```mermaid
+flowchart LR
+    Scene["Active Unity Scene"] --> Build["Single-Scene Android APK Build"]
+    Build --> Deploy["ADB Install & Launch (Meta Quest / Android XR)"]
+    Deploy --> Logs["Live Device Logcat Stream in Unity"]
+```
+
 ## Requirements
 
 - Unity 2021.3 or newer.
